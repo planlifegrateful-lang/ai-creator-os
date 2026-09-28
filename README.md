@@ -1,38 +1,50 @@
-# AI Creator OS
+# AI Creator OS v1.0.0
 
-**Complete digital product ready to sell on Gumroad or Whop.**
+**Complete digital product ready to sell on Gumroad or Whop.**  
+Zero API keys required to launch. Ship in under 60 minutes.
 
-Zero API keys required to launch.
+[![Version](https://img.shields.io/badge/version-1.0.0-blue)](CHANGELOG.md)
 
 ## What's Inside
 
-- `AI-Creator-OS-Sales-Page.md` → Full high-converting sales page (copy-paste ready)
-- `14-Day-Content-to-Cash-Calendar.md` → Daily content plan that drives sales
-- `UGC-Scripts-AI-Creator-OS.md` → 7 ready-to-film video scripts
-- `Offer-Architecture-Pricing.md` → Pricing, value stack, and offer structure
+| File | Purpose |
+|------|--------|
+| `AI-Creator-OS-Sales-Page.md` | Full high-converting sales page (copy-paste ready) |
+| `14-Day-Content-to-Cash-Calendar.md` | Daily content plan that drives sales |
+| `UGC-Scripts-AI-Creator-OS.md` | 7 ready-to-film video scripts |
+| `Offer-Architecture-Pricing.md` | Pricing, value stack, offer structure |
+| `LAUNCH.md` | Seller launch checklist (do this first) |
+| `OPERATOR.md` | How to run and optimize after launch |
+| `CUSTOMER-ONBOARDING.md` | Post-purchase experience + support boundaries |
+| `GUMROAD-UPLOAD-CHECKLIST.md` | Exact upload steps for Gumroad/Whop |
+| `CHANGELOG.md` | Version history |
+| `LICENSE` | MIT |
 
-## How to Launch (Fastest Path)
+## Fastest Path to Revenue
 
-1. Download this entire repo as ZIP (Code → Download ZIP)
-2. Go to Gumroad or Whop → New Product
-3. Upload the files or the ZIP
-4. Paste the content from `AI-Creator-OS-Sales-Page.md` as your product description
-5. Set price to **$97**
-6. Publish
-
-That's it. You now have a live product.
+1. Open **LAUNCH.md** and execute every checkbox.
+2. Paste sales page → set $97 → publish.
+3. Run the 14-day calendar starting today.
+4. Track everything in **OPERATOR.md**.
 
 ## Recommended Pricing
 
-- Core: $97
-- Order bump: +$27 (First $1k Launch Checklist)
-- Pro: $147
-- Done-With-You: $297
+- **Core:** $97
+- **Order bump:** +$27 (First $1k Launch Checklist)
+- **Pro:** $147
+- **Done-With-You:** $297
 
-## Next Level (Optional)
+## Known Limitations (Honest)
 
-When you want automation later, you can add AutoGPT + API keys.  
-But you do **not** need them to start selling today.
+- This is a documentation + template product. No live AutoGPT agent JSON files are shipped (you import prompts into your own AutoGPT / Claude / Cursor).
+- Revenue requires your traffic and consistent posting of the calendar.
+- External accounts (Gumroad, Whop, social platforms) are your responsibility.
+
+## License
+
+MIT – see LICENSE.
 
 ---
-Created for maximum speed and minimum bottlenecks.
+
+Created for maximum speed and minimum bottlenecks.  
+**Ship today. Optimize from data.**

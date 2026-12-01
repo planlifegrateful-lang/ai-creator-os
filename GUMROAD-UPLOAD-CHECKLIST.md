@@ -1,27 +1,32 @@
-# Gumroad / Whop Upload Checklist (Exact Steps)
+# Store Upload Checklist — Gumroad or Payhip
 
-## Gumroad
-1. Login → Products → New product
-2. Type: Digital product
-3. Name: AI Creator OS
-4. Description: Paste full text from `AI-Creator-OS-Sales-Page.md`
-5. Price: 97 USD
-6. Files: Upload the repo ZIP (or all .md files)
-7. Cover image: Create a simple 1280×720 or use a clean text graphic with “AI Creator OS – $97”
-8. Call to action button: “Get Instant Access”
-9. Enable “Instant delivery”
-10. Optional: Add order bump product (create a second cheap product or use Gumroad’s bump feature if available)
-11. Publish → copy share link
+Use this checklist for the storefront you actually operate. Do not assume an account, payment method, checkout or feature is active because this file mentions it.
 
-## Whop
-1. Create product → Digital download
-2. Same name + description paste
-3. Price $97
-4. Upload files
-5. Set access to “Instant”
-6. Publish
+## Before creating the listing
 
-## After Upload
-- Test purchase with a second account or Gumroad test mode if available
-- Confirm download works
-- Add link to all bios and first 3 content pieces today
+1. Sign in to the chosen storefront.
+2. Create a digital product listing.
+3. Use the reviewed AI Creator OS description.
+4. Enter the price explicitly approved by the owner.
+5. Upload the verified ZIP or selected Markdown files.
+6. Add a cover and preview that show the actual contents.
+7. Explain that the product is a document/template pack, not connected software or a guaranteed income system.
+8. Set delivery and refund/support terms that you can fulfill.
+
+## Before publishing
+
+- [ ] Open the listing preview on mobile and desktop.
+- [ ] Check spelling, links, file names and included deliverables.
+- [ ] Confirm the checkout shows the approved price and currency.
+- [ ] Test the buyer download and open the delivered files.
+- [ ] Confirm payment/payout setup in the live account.
+- [ ] Save the verified public product URL.
+
+## After publishing
+
+- [ ] Record the live listing URL in the control plane.
+- [ ] Make a test visit to confirm the public page loads.
+- [ ] Publish only reviewed promotional content.
+- [ ] Record views, clicks, orders, refunds and cleared payouts separately.
+
+Do not create fake purchases, reviews, testimonials or earnings claims. Do not use an old storefront URL as a current checkout.

@@ -1,39 +1,45 @@
-# OPERATOR GUIDE – Run AI Creator OS Like a Business
+# Operator Guide — AI Creator OS
 
-You are the operator. This file is your daily/weekly operating system.
+This is a manual operating guide for the document pack. It does not connect to Gumroad, Payhip, social accounts or analytics automatically.
 
-## Daily (15–20 min)
-1. Check Gumroad/Whop dashboard for sales + views
-2. Post or schedule 1–2 pieces from the 14-day calendar
-3. Reply to every comment that asks about the product within 2 hours
-4. Note any objections you hear → feed them into next content
+## Daily routine
 
-## Weekly
-- [ ] Review conversion rate (views → sales). Target: >1% early, >2–3% with proof
-- [ ] Update sales page with any new social proof or screenshots
-- [ ] Adjust price only after 20+ sales (then test +$20–30)
-- [ ] Add one new UGC script variation based on what performed
+1. Check the live storefront for orders, refunds and customer questions.
+2. Publish or schedule a useful post from the 14-day calendar.
+3. Reply within the support window you have actually promised.
+4. Record questions and objections without inventing customer feedback.
 
-## Metrics to Track
-| Metric              | Target (Month 1) | Tool          |
-|---------------------|------------------|---------------|
-| Product page views  | 500+             | Gumroad       |
-| Sales               | 5–7              | Gumroad       |
-| Conversion rate     | ≥1%              | Manual calc   |
-| AOV (with bump)     | ≥$110            | Dashboard     |
-| Content posts       | 3×/day or 14/week| Calendar      |
+## Weekly review
 
-## Upsell Path
-1. Core $97 → bump $27
-2. Email buyers Day 3: offer Pro $147 or Done-With-You $297
-3. Later: create “Done-For-You” or template packs as new products
+- [ ] Record product-page views and link clicks.
+- [ ] Record paid orders, refunds and cleared payouts separately.
+- [ ] Calculate conversion only when numerator and denominator refer to the same period and source.
+- [ ] Review which content generated qualified visits.
+- [ ] Improve one part of the listing or content based on evidence.
+- [ ] Keep real customer quotes only with permission.
 
-## Common Failures & Fixes
-- Zero sales after 100 views → rewrite first 3 lines of sales page + stronger CTA in content
-- High views, low conversion → add social proof / results screenshot
-- No traffic → execute the 14-day calendar aggressively; do not skip days
+Any numeric targets are internal goals, not forecasts or claims. Set them after observing real baseline traffic and sales.
 
-## Scale Levers
-- Affiliate / JV (Gumroad affiliates)
-- TikTok ads once organic converts
-- Bundle with Ebook Whole-Cover or Suno Video Factory assets later
+## Metrics to track
+
+| Metric | What to record |
+|---|---|
+| Product page views | Actual storefront count and date range |
+| Link clicks | Actual analytics count and source |
+| Orders | Paid orders, excluding refunds |
+| Refunds | Count and value |
+| Cleared payouts | Amount actually paid out |
+| Content posts | Published URL and date |
+
+## Common diagnostic questions
+
+- Views but no clicks: Is the CTA clear and relevant?
+- Clicks but no orders: Does the listing match the promise, show real previews, and explain delivery?
+- Orders but refunds: Did the product match the description and arrive correctly?
+- No traffic: Is content being published consistently to an available, verified channel?
+
+Do not invent results or present views/clicks as revenue.
+
+## Future expansion
+
+Add services, automation, paid traffic or higher tiers only after the actual deliverables, cost, support capacity and owner approval are in place.

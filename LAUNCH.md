@@ -1,34 +1,36 @@
-# LAUNCH CHECKLIST – AI Creator OS (Do This Today)
+# Launch Checklist — AI Creator OS
 
-**Goal:** Live product on Gumroad or Whop in under 60 minutes.
+**Status: NOT PUBLISHED / OWNER REVIEW REQUIRED.** This checklist does not mean a storefront listing is live.
 
-## Pre-flight (5 min)
-- [ ] Download this repo as ZIP (Code → Download ZIP)
-- [ ] Have Gumroad or Whop account ready
-- [ ] Decide price: **$97** core (recommended)
-- [ ] Decide order bump: **+$27** First $1k Launch Checklist
+## Preflight
 
-## Product Setup (20–30 min)
-1. [ ] Create new product → name: **AI Creator OS**
-2. [ ] Upload the ZIP or individual `.md` files as product files
-3. [ ] Paste entire content of `AI-Creator-OS-Sales-Page.md` into product description
-4. [ ] Set price to **$97**
-5. [ ] Add order bump / upsell: “First $1k Launch Checklist + Headlines” → **$27**
-6. [ ] (Optional) Create Pro variant at **$147** and Done-With-You at **$297**
-7. [ ] Set product URL / permalink (e.g. `/l/ai-creator-os`)
-8. [ ] Enable instant delivery
-9. [ ] **PUBLISH**
+- [ ] Review every file in the ZIP and confirm the download matches the README.
+- [ ] Confirm that the product description matches the actual included documents.
+- [ ] Remove placeholders and unsupported claims.
+- [ ] Approve one price and refund policy.
+- [ ] Prepare a clear cover image and a preview of the actual files.
+- [ ] Choose the active storefront (Gumroad or Payhip) and verify account access.
 
-## Post-Publish (10 min)
-- [ ] Copy the product link
-- [ ] Add to bio (TikTok, Instagram, YouTube, Twitter/X)
-- [ ] Pin a comment on your latest video: “Full system → [link]”
-- [ ] Schedule first 3 posts from `14-Day-Content-to-Cash-Calendar.md`
-- [ ] Open `OPERATOR.md` and track first sales
+## Product setup
 
-## Success Criteria (Week 1)
-- Product is live and buyable
-- At least 1 sale or 50+ product page views
-- 3+ content pieces posted that reference the offer
+1. [ ] Create the digital product listing.
+2. [ ] Use the reviewed sales-page copy.
+3. [ ] Enter only the owner-approved price.
+4. [ ] Upload the verified ZIP or selected files.
+5. [ ] Enable delivery only after confirming the correct files are attached.
+6. [ ] Review the checkout on mobile and desktop.
+7. [ ] Test the complete buyer journey using an available test method or a controlled purchase.
+8. [ ] Confirm the download opens and all files are readable.
+9. [ ] Confirm the refund/support terms are accurate.
+10. [ ] Publish only after every check is complete.
 
-**Do not wait for perfect.** Ship today. Optimize from real data.
+## After publication
+
+- [ ] Save the live product URL in the control-plane index.
+- [ ] Make one approved promotional post with the correct checkout link.
+- [ ] Record the post URL.
+- [ ] Track views, clicks, orders, refunds and cleared payouts separately.
+
+## Success criteria
+
+A successful setup means the live listing is accurate, checkout works, the correct files are delivered, and the customer can understand what is included. Sales are a separate outcome and are not guaranteed.

@@ -1,137 +1,60 @@
-# AI Creator OS — Sales Page (Ready to Paste on Gumroad / Whop)
+# AI Creator OS — Draft Listing Copy
 
-**Headline**  
-Launch High-Converting Digital Products in 48 Hours Using AutoGPT + Proven Creator Systems
+**Publication status: DRAFT.** Review the included files, select an owner-approved price, and verify storefront delivery before publishing.
 
-**Subheadline**  
-For UGC creators, digital product sellers, and solopreneurs who want to stop guessing and start shipping products that actually sell — without building everything from scratch.
+## Headline
 
----
+A practical planning pack for organizing your digital-product launch
 
-### The Pain (Read This If You’re Tired)
+## Subheadline
 
-- You have ideas but never finish the product
-- You spend days writing sales pages that convert at 0.5%
-- You post content that gets views but zero sales
-- You know AI can help but the tools feel fragmented and slow
-- You keep buying courses that teach theory instead of giving you the finished system
+Use an editable 14-day content calendar, seven short-form script drafts, offer-planning worksheets and launch checklists to organize your next digital product.
 
-### The Solution
+## The problem this pack helps organize
 
-**AI Creator OS** is the complete operating system that turns AutoGPT + your Gumroad/Whop keys into a revenue machine.
+- You have a product idea but need a clearer launch sequence.
+- You want a content plan instead of deciding what to post every day.
+- You need a starting point for product descriptions, pricing decisions and buyer onboarding.
+- You want a repeatable checklist for checking the store listing and delivery process.
 
-You get the exact templates, prompts, agent workflows, sales page structures, content calendars, and delivery systems used by creators who consistently hit 4–5 figures per launch.
+## What is included
 
----
+1. **14-day content calendar** — prompts and post ideas that you can adapt to your product and audience.
+2. **Seven editable short-form scripts** — faceless/UGC-style starting drafts; replace any personal-experience wording with your own truthful experience.
+3. **Offer architecture and pricing worksheet** — a planning framework, not market research or a promise that a particular price will sell.
+4. **Launch checklist** — steps for preparing a product page, files, checkout and delivery.
+5. **Operator guide** — a manual routine for tracking views, clicks, orders and customer questions.
+6. **Customer onboarding template** — a sample delivery message and clear support boundaries.
+7. **Store upload checklist** — a reminder to verify the listing and test the buyer journey.
 
-### What’s Inside (Deliverables)
+## What is not included
 
-**1. AutoGPT Agent Pack (Ready to Import)**
-- Product Ideation Agent
-- Sales Page Writer Agent
-- Content Calendar Generator
-- Email Sequence Builder
-- Pricing Psychologist Agent
+This is a document and template pack. It does not include ready-to-run AutoGPT agent files, an n8n workflow, connected API services, paid AI access, a private prompt library, live coaching, done-for-you product setup, or guaranteed sales.
 
-**2. Complete Digital Product Templates**
-- Notion Template Product Blueprint
-- Mini-Course Structure + Workbook
-- Prompt Pack Product (high-margin)
-- UGC Script Library Product
+## Who it may help
 
-**3. Sales Page & Funnel Assets**
-- Full high-converting sales page template (this exact structure)
-- 3 price-tier offer architecture
-- Order bump + upsell scripts
-- 5-email launch sequence
+- New digital-product sellers who want a structured launch checklist.
+- Creators who need editable content prompts and short-form script drafts.
+- Small operators who prefer a simple manual workflow.
 
-**4. Content-to-Cash Engine**
-- 14-day TikTok/Reels content calendar mapped to your offer
-- 7 UGC-style video scripts ready to film
-- Caption + hashtag packs
+## Pricing and terms
 
-**5. Delivery & Automation System**
-- Instant delivery checklist
-- N8N workflow stub for post-purchase automation
-- Support boundary templates (so you don’t burn out)
+The selling price, any bundle, bonus, refund policy and delivery terms must be selected and approved by the seller before publication. Do not publish unverified comparison values, invented scarcity, unearned testimonials or unsupported earnings claims.
 
-**6. Pricing & Offer Psychology Playbook**
-- Value stack formulas
-- Charm pricing recommendations
-- Anchoring scripts
-
----
-
-### Bonuses (Limited)
-
-- Bonus 1: “First $1k Launch” checklist (48-hour version)
-- Bonus 2: 10 high-converting headline formulas
-- Bonus 3: Private prompt library for Anthropic/Claude inside AutoGPT
-
----
-
-### Who This Is For
-- Creators who already have (or will set up) AutoGPT + Gumroad/Whop
-- People who want systems over motivation
-- Anyone ready to sell their first or next digital product this month
-
-### Who This Is Not For
-- People looking for “get rich quick” with zero work
-- Those who refuse to fill in their own API keys and ship
-
----
-
-### Pricing (Recommended)
-
-**Core Offer: $97**  
-Full AI Creator OS + all templates + agent pack
-
-**Pro: $147**  
-Everything + 1 live setup call recording + priority prompt updates
-
-**Done-With-You: $297**  
-Everything + personal review of your first product sales page
-
-**Value Stack Shown on Page:**
-- Agent Pack → $197 value
-- Sales Page + Funnel Assets → $147 value
-- Content Engine → $97 value
-- Delivery System → $67 value
-- Pricing Playbook → $47 value  
-**Total Value: $555 → Today $97**
-
----
-
-### Guarantee
-30-day “Ship or Refund” guarantee.  
-If you follow the system and don’t have a product live within 30 days, email us and get every dollar back.
-
----
-
-### FAQ
+## Frequently asked questions
 
 **Do I need coding skills?**  
-No. AutoGPT + the provided agents handle it.
+No. The included files are documents and editable templates.
 
-**Does this work with free tiers?**  
-Yes for testing. Real keys unlock full power.
+**Does this include AI subscriptions or API keys?**  
+No. Any AI service or paid access is separate and optional.
 
-**How fast can I launch?**  
-Most users ship their first product in 48–72 hours using the templates.
+**Will this guarantee sales or a launch within a fixed time?**  
+No. Results depend on the product, offer, audience, execution and market. This pack provides planning materials, not guaranteed outcomes.
 
-**Will this work if I already have an audience?**  
-Even better — the content calendar is built to convert existing traffic.
+**Is the storefront already connected?**  
+No. The seller must create and verify the listing, checkout, delivery files and payment settings in their own storefront.
 
----
+## Call to action
 
-**CTA**  
-Get Instant Access → [Buy on Gumroad / Whop]
-
----
-
-### Next Actions After Purchase
-1. Download the zip
-2. Import the AutoGPT agents
-3. Fill your real API keys
-4. Choose one product template and run the Sales Page Writer agent
-5. Publish on Gumroad/Whop within 48 hours
+Use the planning pack to organize your next product launch. Review the contents and terms before purchasing.

@@ -1,47 +1,80 @@
-# 7 Ready-to-Film UGC Scripts for AI Creator OS
+# Seven Editable Short-Form Scripts — AI Creator OS
 
-## Script 1 – Pattern Interrupt (Highest Converting Hook)
-**0-3s Hook:** “Stop building digital products the hard way.”  
-**Body:** I used to spend weeks writing sales pages and content calendars. Now AutoGPT + this system does 80% of the work in a few hours.  
-**Demo:** Quick screen of agent generating a sales page.  
-**CTA:** “Link in bio if you want the exact OS.”  
-**On-screen text:** “From idea → live product in 48 hours”
+**Use these as drafts.** Do not present a first-person result, testimonial, customer quote or product demonstration as real unless it actually happened. Replace bracketed text with verified details.
 
-## Script 2 – Problem Agitation
-**Hook:** “Your digital product is stuck in drafts for a reason.”  
-**Body:** Most creators never launch because the sales page, content, and delivery system feel overwhelming. This removes all of that.  
-**CTA:** “I put the whole system together — link below.”
+## Script 1 — Stuck at the planning stage
 
-## Script 3 – Results Focused
-**Hook:** “I launched a $97 product in one weekend.”  
-**Body:** Used the agent pack to write the page, the calendar to promote it, and the delivery system so buyers got instant value.  
-**CTA:** “Want the same stack? It’s in the bio.”
+**Hook:** "Got a digital product idea but keep getting stuck on what to do next?"
 
-## Script 4 – Soft Educational
-**Hook:** “The real reason most AI tools don’t make you money.”  
-**Body:** Because they give you the model but not the offer architecture, sales page, and content system. That’s what this fixes.  
-**CTA:** “Full breakdown linked.”
+**Body:** "A simple launch plan can help. This pack includes a 14-day content calendar, seven editable short-form scripts, and checklists for preparing your product page and delivery."
 
-## Script 5 – Social Proof Style
-**Hook:** “Creators are finally shipping instead of planning.”  
-**Body:** When the templates and agents are already built, the only variable left is you hitting publish.  
-**CTA:** “Get the OS.”
+**Visual:** Faceless screen recording showing the actual files.
 
-## Script 6 – Urgency / Scarcity
-**Hook:** “I’m removing the bonuses in 48 hours.”  
-**Body:** The First $1k Launch checklist and prompt library are only staying for a short time.  
-**CTA:** “Last chance — link in bio.”
+**CTA:** "Review the contents and see if the planning pack fits your workflow."
 
-## Script 7 – Direct Demo
-**Hook:** “Watch me generate a full sales page in under 3 minutes.”  
-**Body:** Screen recording of AutoGPT agent using the exact prompt from the OS.  
-**CTA:** “This is one of the agents inside. Full access linked.”
+## Script 2 — Break the launch into steps
 
----
+**Hook:** "A digital product launch is easier to manage when the steps are written down."
 
-### Filming Notes
-- Film vertical 9:16
-- Natural lighting + clean background
-- Speak slightly faster than normal conversation
-- Add captions (most watch muted)
-- End every video with the same verbal CTA for consistency
+**Body:** "Start with the offer, prepare the files, check the checkout, test delivery, then plan the content. The AI Creator OS documents organize those steps."
+
+**Visual:** Checklist with each step highlighted.
+
+**CTA:** "Save this sequence or review the included launch checklist."
+
+## Script 3 — Show the calendar
+
+**Hook:** "Not sure what to post about your digital product?"
+
+**Body:** "The pack includes a 14-day content planning calendar. Adapt each prompt to your audience and use only product details you can verify."
+
+**Visual:** Scroll through the actual calendar.
+
+**CTA:** "Take a look at the included files before deciding."
+
+## Script 4 — Use scripts as starting points
+
+**Hook:** "You don't need to start every short-form script from a blank page."
+
+**Body:** "These seven editable drafts give you a structure for hooks, explanations, visuals and calls to action. Add your own truthful details before posting."
+
+**Visual:** Show one script being customized.
+
+**CTA:** "Review the script pack and adapt it to your offer."
+
+## Script 5 — Explain what is included
+
+**Hook:** "What do you actually get in this planning pack?"
+
+**Body:** "A content calendar, seven script drafts, a pricing worksheet, a launch checklist, an operator guide and a buyer-onboarding template."
+
+**Visual:** Show each actual file name.
+
+**CTA:** "Check the full contents list before purchasing."
+
+## Script 6 — Be clear about limitations
+
+**Hook:** "Here's what this digital product does — and what it doesn't."
+
+**Body:** "It gives you documents and templates to organize your work. It does not include live AI agents, API subscriptions, connected storefronts or guaranteed sales."
+
+**Visual:** On-screen included / not-included list.
+
+**CTA:** "Choose it only if those documents are what you need."
+
+## Script 7 — Walk through a file
+
+**Hook:** "Let's turn one content-calendar prompt into a short video."
+
+**Body:** "Choose a topic, write one useful point, show the actual product detail, and finish with a truthful call to action. The pack gives you editable starting structures."
+
+**Visual:** Screen recording of a real file and your editing process.
+
+**CTA:** "Review the pack contents and decide whether it fits your needs."
+
+## Production notes
+
+- Use faceless visuals if preferred.
+- Use your own voice or properly licensed/synthetic narration with required disclosures.
+- Keep captions readable and inside platform safe areas.
+- Do not use fabricated testimonials, simulated sales dashboards or unsupported performance claims.

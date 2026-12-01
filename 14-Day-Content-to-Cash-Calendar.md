@@ -1,81 +1,51 @@
-# 14-Day Content-to-Cash Calendar
-## Mapped to AI Creator OS / Any Digital Product Offer
+# 14-Day Content Planning Calendar
+## Adaptable to AI Creator OS or another digital product
 
-Goal: Turn attention into email + sales every day.
+This calendar is a planning aid, not a promise of traffic, sales or income. Use only accurate product details and real evidence.
 
-### Week 1 – Awareness + Desire
+### Week 1 — Awareness and usefulness
 
-**Day 1**  
-Hook: “I stopped building products from scratch…”  
-Format: Talking head + screen recording of AutoGPT  
-CTA: Comment “OS” for the free checklist
+**Day 1 — Problem:** Explain one common obstacle your audience faces. CTA: save the checklist or visit the product page.
 
-**Day 2**  
-Hook: “The $97 product that took me 4 hours to make”  
-Show the sales page structure  
-CTA: Link in bio
+**Day 2 — Workflow:** Show the steps you use to plan a digital product. Do not claim a launch time or result unless you can substantiate it.
 
-**Day 3**  
-UGC-style: “POV: You finally have an AI that writes your sales page”  
-CTA: Soft pitch + “link in bio”
+**Day 3 — Product contents:** Show the actual calendar or script files included in the pack.
 
-**Day 4**  
-Educational: 3 biggest mistakes that kill digital product launches  
-CTA: “I fixed all three inside AI Creator OS”
+**Day 4 — Education:** Share three practical launch-preparation checks. Do not claim the pack solves problems that its files do not address.
 
-**Day 5**  
-Proof / Results: Show a real (or simulated) sales dashboard  
-CTA: “Want the exact system?”
+**Day 5 — Transparent progress:** Show your real workflow or a clearly labeled sample. Never use a simulated sales dashboard as customer proof.
 
-**Day 6**  
-Behind-the-scenes: Setting up the AutoGPT agents  
-CTA: “Full system linked”
+**Day 6 — Behind the scenes:** Demonstrate how to adapt a content-calendar entry or script. Do not imply that ready-to-run agents are included.
 
-**Day 7**  
-Carousel or list: “Everything inside the OS”  
-Strong CTA to sales page
+**Day 7 — Contents overview:** List the actual files and explain who may find them useful.
 
-### Week 2 – Conversion + Urgency
+### Week 2 — Questions and decision support
 
-**Day 8**  
-Objection crusher: “I don’t have time to learn AI tools”  
-Show how fast the templates are  
-CTA: Direct to offer
+**Day 8 — Objection:** Answer one genuine question about time, tools or setup.
 
-**Day 9**  
-UGC testimonial style (even if self-recorded first)  
-CTA: “Get it now”
+**Day 9 — Experience:** Share your own honest experience, or make it an educational example. Do not invent a testimonial.
 
-**Day 10**  
-Value stack reveal + price anchoring  
-CTA: Hard sell
+**Day 10 — Price transparency:** Explain the actual price and exactly what the buyer receives. Do not use fabricated value-stack comparisons.
 
-**Day 11**  
-“What happens after you buy” walkthrough  
-Builds trust + reduces refunds
+**Day 11 — Buyer journey:** Show the real download and onboarding files, without pretending a storefront is already connected.
 
-**Day 12**  
-Last chance style: “Bonuses come off in 48 hours”  
-Urgency
+**Day 12 — Useful reminder:** Revisit the strongest practical tip. Mention a deadline only if a real, approved deadline exists.
 
-**Day 13**  
-FAQ rapid-fire video  
-Handles final objections
+**Day 13 — FAQ:** Answer the most common genuine questions and state what is not included.
 
-**Day 14**  
-Final push + social proof montage  
-Strong CTA
+**Day 14 — Summary:** Recap the files, intended audience and limitations. Use a clear, truthful CTA.
 
----
+## Daily posting rules
 
-### Daily Posting Rules
-- First 3 seconds must stop the scroll
-- Every post ends with a clear next action
-- Alternate educational / proof / direct pitch
-- Use the same 3–5 hashtags for consistency
+- Lead with a useful, truthful point.
+- Use real product screenshots or clearly labeled examples.
+- Do not fabricate results, scarcity, customer quotes or testimonials.
+- Disclose affiliate relationships and synthetic media when applicable.
+- Track views, clicks, orders, refunds and cleared payouts separately.
 
-### Caption Template
-Hook line  
-One short story or insight  
-One clear benefit  
-CTA (comment keyword or link in bio)
+## Caption template
+
+One useful hook  
+One practical explanation  
+One accurate product detail  
+One clear CTA

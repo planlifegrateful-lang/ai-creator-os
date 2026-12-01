@@ -1,50 +1,39 @@
-# AI Creator OS v1.0.0
+# AI Creator OS v1.0.1
 
-**Complete digital product ready to sell on Gumroad or Whop.**  
-Zero API keys required to launch. Ship in under 60 minutes.
+**A practical digital-product planning and content-operations document pack.**
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue)](CHANGELOG.md)
+This repository contains editable planning documents and scripts. It is not a connected software service, a ready-to-run agent platform, or a revenue guarantee.
 
-## What's Inside
+## Included files
 
-| File | Purpose |
-|------|--------|
-| `AI-Creator-OS-Sales-Page.md` | Full high-converting sales page (copy-paste ready) |
-| `14-Day-Content-to-Cash-Calendar.md` | Daily content plan that drives sales |
-| `UGC-Scripts-AI-Creator-OS.md` | 7 ready-to-film video scripts |
-| `Offer-Architecture-Pricing.md` | Pricing, value stack, offer structure |
-| `LAUNCH.md` | Seller launch checklist (do this first) |
-| `OPERATOR.md` | How to run and optimize after launch |
-| `CUSTOMER-ONBOARDING.md` | Post-purchase experience + support boundaries |
-| `GUMROAD-UPLOAD-CHECKLIST.md` | Exact upload steps for Gumroad/Whop |
+| File | What is actually included |
+|---|---|
+| `AI-Creator-OS-Sales-Page.md` | Draft listing copy to review and customize |
+| `14-Day-Content-to-Cash-Calendar.md` | 14-day content planning calendar |
+| `UGC-Scripts-AI-Creator-OS.md` | Seven editable faceless/UGC script drafts |
+| `Offer-Architecture-Pricing.md` | Offer and pricing worksheet; proposals are not approved prices |
+| `LAUNCH.md` | Storefront setup and pre-publication checklist |
+| `OPERATOR.md` | Manual daily/weekly operating guide |
+| `CUSTOMER-ONBOARDING.md` | Buyer onboarding and support-boundary template |
+| `GUMROAD-UPLOAD-CHECKLIST.md` | Store listing and delivery verification checklist |
 | `CHANGELOG.md` | Version history |
-| `LICENSE` | MIT |
+| `LICENSE` | MIT license |
 
-## Fastest Path to Revenue
+## Important scope and limitations
 
-1. Open **LAUNCH.md** and execute every checkbox.
-2. Paste sales page → set $97 → publish.
-3. Run the 14-day calendar starting today.
-4. Track everything in **OPERATOR.md**.
+- No ready-to-run AutoGPT agent JSON files are included.
+- No n8n workflow, connected API integration, email automation, or storefront connection is included.
+- No live setup call, done-for-you service, private prompt library, or separate bonus checklist is included.
+- AI tools may be used manually with the documents, but their access, cost and outputs are separate.
+- Sales, conversion rates, launch speed and earnings are not guaranteed.
+- The seller must verify all product claims, pricing, files, checkout, delivery and refund terms before publishing.
 
-## Recommended Pricing
+## Before listing
 
-- **Core:** $97
-- **Order bump:** +$27 (First $1k Launch Checklist)
-- **Pro:** $147
-- **Done-With-You:** $297
+1. Review the actual ZIP contents against the included-file table.
+2. Replace every placeholder and unsupported personal-result claim.
+3. Choose and approve a price; this repository does not set one.
+4. Test the complete buyer checkout and download flow.
+5. Use only a storefront link verified in the live Gumroad or Payhip account.
 
-## Known Limitations (Honest)
-
-- This is a documentation + template product. No live AutoGPT agent JSON files are shipped (you import prompts into your own AutoGPT / Claude / Cursor).
-- Revenue requires your traffic and consistent posting of the calendar.
-- External accounts (Gumroad, Whop, social platforms) are your responsibility.
-
-## License
-
-MIT – see LICENSE.
-
----
-
-Created for maximum speed and minimum bottlenecks.  
-**Ship today. Optimize from data.**
+**Status:** documentation pack prepared; storefront listing and external checkout are not verified by this repository.
